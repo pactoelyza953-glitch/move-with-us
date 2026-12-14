@@ -1,0 +1,1590 @@
+
+/* =====================================
+   MOVE WITH US - GLOBAL SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --dark: #100d10;
+    --dark2: #171116;
+    --dark3: #211820;
+    --pink: #ef6293;
+    --pink-dark: #bd3768;
+    --white: #ffffff;
+    --muted: #c9bec6;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: var(--dark);
+    color: var(--white);
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.section-padding {
+    padding: 110px 10%;
+}
+
+.eyebrow {
+    color: var(--pink);
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 15px 27px;
+    border-radius: 40px;
+    background: var(--pink);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s ease;
+}
+
+.main-button:hover {
+    background: var(--pink-dark);
+    transform: translateY(-4px);
+}
+
+.text-button {
+    color: white;
+    font-size: 13px;
+    border-bottom: 1px solid var(--pink);
+    padding-bottom: 5px;
+    transition: 0.3s;
+}
+
+.text-button:hover {
+    color: var(--pink);
+}
+
+
+/* =====================================
+   PAGE FADE TRANSITIONS
+===================================== */
+
+body.page-enter {
+    animation: pageFadeIn 0.55s ease both;
+}
+
+body.page-leave {
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+}
+
+@keyframes pageFadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+/* =====================================
+   NAVIGATION BAR
+===================================== */
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--dark2);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--pink);
+}
+
+ {
+    display: flex;
+    gap: 30px;
+
+}
+
+ a {
+    color: #ddd;
+    font-size: 12px;
+    transition: 0.3s;
+    position: relative;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: var(--pink);
+}
+
+.navbar nav a.active::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: var(--pink);
+    bottom: -9px;
+    left: 0;
+}
+
+.nav-button {
+    background: var(--pink);
+    color: white;
+    padding: 12px 23px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.nav-button:hover {
+    background: var(--pink-dark);
+}
+
+
+/* =====================================
+   HOMEPAGE HERO
+===================================== */
+
+.hero {
+    min-height: 85vh;
+    position: relative;
+    display: flex;
+    alig.navbar navn-items: center;
+    padding: 80px 10%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(16,13,16,0.98),
+            rgba(16,13,16,0.72),
+            rgba(16,13,16,0.25)
+        ),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: 1.08;
+    font-weight: 900;
+    margin-bottom.navbar nav: 25px;
+}
+
+.hero h1 span,
+.intro-content h2 span,
+.section-heading h2 span {
+    color: var(--pink);
+}
+
+.description {
+    color: var(--muted);
+    line-height: 1.9;
+    max-width: 480px;
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.hero-label {
+    position: absolute;
+    bottom: 30px;
+    right: 10%;
+    text-align: right;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--muted);
+}
+
+.hero-label span {
+    color: var(--pink);
+    display: block;
+    margin-bottom: 7px;
+}
+
+
+/* =====================================
+   PAGE HEADERS
+===================================== */
+
+.page-hero {
+    min-height: 55vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.page-hero-content {
+    max-width: 750px;
+}
+
+.page-hero h1 {
+    font-size: clamp(42px, 6vw, 75px);
+    line-height: 1.12;
+    font-weight: 900;
+    margin-bottom: 22px;
+}
+
+.page-hero h1 span {
+    color: var(--pink);
+}
+
+.page-hero-content > p:last-child {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 500px;
+}
+
+.about-hero {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(16,13,16,0.96),
+            rgba(16,13,16,0.55)
+        ),
+        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438");
+}
+
+.workout-hero {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(16,13,16,0.96),
+            rgba(16,13,16,0.55)
+        ),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48");
+}
+
+.wellness-hero {
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(16,13,16,0.96),
+            rgba(16,13,16,0.55)
+        ),
+        url("https://images.unsplash.com/photo-1506126613408-eca07ce68773");
+}
+
+
+/* =====================================
+   SECTION HEADINGS
+===================================== */
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 65px;
+}
+
+.section-heading h2 {
+    font-size: clamp(35px, 4vw, 57px);
+    line-height: 1.15;
+    font-weight: 900;
+    margin-bottom: 25px;
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   HOME INTRODUCTION
+===================================== */
+
+.home-intro {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    background: var(--dark2);
+}
+
+.intro-image,
+.intro-content {
+    flex: 1;
+}
+
+.intro-image img {
+    height: 440px;
+    border-radius: 12px;
+}
+
+.intro-content h2 {
+    font-size: clamp(35px, 4vw, 55px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.intro-content p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   FEATURE CARDS
+===================================== */
+
+.home-features {
+    background: var(--dark);
+}
+
+.workout-info a {
+    color: var(--pink);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.workout-reminder {
+    background: var(--dark);
+}
+
+.reminder-content {
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+}
+
+.reminder-content h2 {
+    fo
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: var(--dark2);
+    padding: 40px 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.06);
+    transition: 0.35s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--pink);
+    background: var(--dark3);
+}
+
+.feature-number {
+    display: block;
+    color: var(--pink);
+    font-size: 35px;
+    font-weight: 900;
+    margin-bottom: 35px;
+}
+
+.feature-card h3 {
+    font-size: 19px;
+    margin-bottom: 17px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.feature-card a {
+    color: var(--pink);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =====================================
+   MOTIVATION SECTIONS
+===================================== */
+
+.home-quote,
+.wellness-quote {
+    padding: 120px 10%;
+    text-align: center;
+    background:
+        linear-gradient(
+            rgba(35,12,25,0.87),
+            rgba(16,13,16,0.95)
+        ),
+        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438")
+        center/cover no-repeat;
+}
+
+.home-quote h2,
+.wellness-quote h2 {
+    font-size: clamp(32px, 5vw, 60px);
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.home-quote h2 span,
+.wellness-quote h2 span {
+    color: var(--pink);
+}
+
+.home-quote > p:not(.eyebrow),
+.wellness-quote > div > p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+
+/* =====================================
+   ABOUT PAGE
+===================================== */
+
+.about-main {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    background: var(--dark2);
+}
+
+.about-main-image,
+.about-main-content {
+    flex: 1;
+}
+
+.about-main-image img {
+    height: 470px;
+    border-radius: 12px;
+}
+
+.about-main-content h2 {
+    font-size: clamp(35px, 4vw, 55px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.about-main-content h2 span {
+    color: var(--pink);
+}
+
+.about-main-content p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+
+/* =====================================
+   MISSION CARDS
+===================================== */
+
+.mission-section {
+    background: var(--dark);
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.mission-card {
+    padding: 35px;
+    background: var(--dark2);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.mission-card:hover {
+    transform: translateY(-8px);
+}
+
+.mission-card > span {
+    color: var(--pink);
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.mission-card h3 {
+    margin: 25px 0 15px;
+}
+
+.mission-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   WORKOUT PAGE
+===================================== */
+
+.workout-intro {
+    background: var(--dark2);
+}
+
+.workout-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.workout-card {
+    background: var(--dark3);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.35s;
+}
+
+.workout-card:hover {
+    transform: translateY(-8px);
+}
+
+.workout-image {
+    height: 250px;
+    position: relative;
+    overflow: hidden;
+}
+
+.workout-image img {
+    height: 100%;
+    transition: 0.5s;
+}
+
+.workout-card:hover .workout-image img {
+    transform: scale(1.08);
+}
+
+.workout-image span {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    background: var(--pink);
+    padding: 10px 14px;
+    border-radius: 50%;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.workout-info {
+    padding: 27px;
+}
+
+.category {
+    color: var(--pink);
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.workout-info h3 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.workout-info > p:not(.category) {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+    margin-bottom: 22px;
+}
+nt-size: clamp(35px, 4vw, 55px);
+    margin-bottom: 22px;
+}
+
+.reminder-content h2 span {
+    color: var(--pink);
+}
+
+.reminder-content > p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+
+/* =====================================
+   WELLNESS PAGE
+===================================== */
+
+.wellness-main {
+    background: var(--dark2);
+}
+
+.wellness-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.wellness-card {
+    background: var(--dark3);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.wellness-card:hover {
+    transform: translateY(-7px);
+}
+
+.wellness-card-image {
+    height: 260px;
+    overflow: hidden;
+}
+
+        transition:
+            max-height 0.4s ease,
+            opacity 0.3s ease,
+            padding 0.3s ease,
+            visibility 0.3s ease,
+        
+.wellness-card-image img {
+    height: 100%;
+    transition: 0.5s;
+}
+
+.wellness-card:hover img {
+    transform: scale(1.06);
+}
+
+.wellness-card-content {
+    padding: 30px;
+}
+
+.wellness-card-content span {
+    color: var(--pink);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.wellness-card-content h3 {
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.wellness-card-content p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   WELLNESS RESOURCES
+===================================== */
+
+.resources {
+    background: var(--dark);
+}
+
+.resource-list {
+    max-width: 800px;
+    margin: auto;
+}
+
+.resource-list a {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 25px 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+    transition: 0.3s;
+}
+
+.resource-list a:hover {
+    background: rgba(239,98,147,0.06);
+}
+
+.resource-list a > span {
+    color: var(--pink);
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.resource-list a > div {
+    flex: 1;
+}
+
+.resource-list h3 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.resource-list p {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.resource-list strong {
+    color: var(--pink);
+    font-size: 22px;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    padding: 70px 10% 25px;
+    background: #0b090b;
+}
+
+.footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 60px;
+    padding-bottom: 55px;
+}
+
+.footer-brand p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.9;
+    max-width: 250px;
+    margin-top: 20px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.footer-links h4 {
+    color: var(--pink);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.footer-links a {
+    color: var(--muted);
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: var(--pink);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.footer-bottom p {
+    color: #897d85;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+
+/* =====================================
+   SCROLL ANIMATIONS
+===================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .section-padding {
+        padding: 85px 6%;
+    }
+
+    .feature-grid,
+    .workout-grid,
+    .mission-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .home-intro,
+    .about-main {
+        gap: 40px;
+    }
+}
+
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        height: 75px;
+        padding: 0 5%;
+    }
+
+    .navbar nav {
+        gap: 10px;
+    }
+
+    .navbar nav a {
+        font-size: 9px;
+    }
+
+    .navbar nav a.active::after {
+        bottom: -6px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .hero {
+        min-height: 80vh;
+        padding: 65px 7%;
+        background-position: 60% center;
+    }
+
+    .hero h1 {
+        font-size: clamp(38px, 10vw, 58px);
+    }
+
+    .hero-label {
+        right: 7%;
+        font-size: 8px;
+    }
+
+    .hero-buttons {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .page-hero {
+        min-height: 45vh;
+        padding: 65px 7%;
+    }
+
+    .page-hero h1 {
+        font-size: clamp(37px, 9vw, 55px);
+    }
+
+    .section-padding {
+        padding: 75px 7%;
+    }
+
+    .home-intro,
+    .about-main {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .intro-image img,
+    .about-main-image img {
+        height: 320px;
+    }
+
+    .feature-grid,
+    .workout-grid,
+    .mission-grid,
+    .wellness-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .workout-image,
+    .wellness-card-image {
+        height: 230px;
+    }
+
+    .home-quote,
+    .wellness-quote {
+        padding: 85px 7%;
+    }
+
+    .footer-top {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    footer {
+        padding: 55px 7% 25px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        line-height: 1.8;
+    }
+
+}
+
+
+/* =====================================
+   SMALL PHONES
+===================================== */
+
+@media (max-width: 390px) {
+
+    .navbar nav {
+        gap: 7px;
+    }
+
+    .navbar nav a {
+        font-size: 8px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .hero h1 {
+        font-size: 37px;
+    }
+
+    .main-button {
+        padding: 13px 18px;
+        font-size: 11px;
+    }
+
+}
+
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
+
+/* =====================================
+   MOBILE NAVIGATION MENU
+===================================== */
+
+/* Hidden on desktop */
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    padding: 8px;
+    z-index: 1002;
+}
+
+/* Three hamburger lines */
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    margin: 6px 0;
+    background: white;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+/* Hamburger animation */
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+
+/* =====================================
+   MOBILE MENU LAYOUT
+===================================== */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar nav {
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+
+        background: #171116;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+
+        padding: 0 20px;
+
+        max-height: 0;
+        overflow: hidden;
+
+opacity: 0;
+visibility: hidden;
+
+border-bottom: 1px solid transparent;
+
+transition: max-height 0.35s ease,
+            opacity 0.3s ease,
+            padding 0.3s ease,
+            border-color 0.3s ease;
+    }
+
+    /* Open menu */
+    .navbar.menu-open nav {
+        max-height: 350px;
+        opacity: 1;
+        visibility: visible;
+        padding: 15px 20px 25px;
+        border-bottom-color: rgba(255,255,255,0.1);
+    }
+
+    .navbar nav a {
+        width: 100%;
+        text-align: center;
+        padding: 17px 10px;
+        font-size: 12px;
+    }
+
+    .navbar nav a.active::after {
+        display: none;
+    }
+
+    .navbar nav a.active {
+        color: var(--pink);
+        background: rgba(239,98,147,0.08);
+        border-radius: 8px;
+    }
+
+    .navbar nav a:hover {
+        color: var(--pink);
+    }
+
+}
+
+
+/* =====================================
+   MOVE WITH US - NEW WORKOUT PAGES
+===================================== */
+
+/* WORKOUT CATEGORY SELECTION */
+
+.workout-categories {
+    background: var(--dark2);
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.category-card {
+    position: relative;
+    min-height: 340px;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    background: var(--dark3);
+    transition: transform 0.35s ease, border-color 0.35s ease;
+    border: 1px solid rgba(255,255,255,0.07);
+}
+
+.category-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.category-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(16,13,16,0.98),
+        rgba(16,13,16,0.35),
+        rgba(16,13,16,0.05)
+    );
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--pink);
+}
+
+.category-card:hover img {
+    transform: scale(1.08);
+}
+
+.category-card-content {
+    position: relative;
+    z-index: 2;
+    padding: 32px;
+    width: 100%;
+}
+
+.category-card-content span {
+    color: var(--pink);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.category-card-content h3 {
+    font-size: clamp(24px, 3vw, 35px);
+    margin: 12px 0;
+}
+
+.category-card-content p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+    max-width: 400px;
+}
+
+.category-card-content strong {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--pink);
+    font-size: 12px;
+}
+
+
+/* CATEGORY PAGE INTRO */
+
+.category-intro {
+    background: var(--dark2);
+    text-align: center;
+}
+
+.category-intro-content {
+    max-width: 720px;
+    margin: auto;
+}
+
+.category-intro h2 {
+    font-size: clamp(30px, 4vw, 48px);
+    margin-bottom: 20px;
+}
+
+.category-intro h2 span {
+    color: var(--pink);
+}
+
+.category-intro p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* EXERCISE COLLECTION */
+
+.exercise-section {
+    background: var(--dark);
+}
+
+.exercise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.exercise-card {
+    display: block;
+    background: var(--dark2);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.06);
+    transition: 0.35s ease;
+}
+
+.exercise-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--pink);
+}
+
+.exercise-card-image {
+    height: 220px;
+    overflow: hidden;
+}
+
+.exercise-card-image img {
+    height: 100%;
+    transition: transform 0.5s ease;
+}
+
+.exercise-card:hover .exercise-card-image img {
+    transform: scale(1.07);
+}
+
+.exercise-card-content {
+    padding: 25px;
+}
+
+.exercise-card-content span {
+    color: var(--pink);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.exercise-card-content h3 {
+    font-size: 18px;
+    margin: 13px 0;
+}
+
+.exercise-card-content p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.exercise-card-content strong {
+    color: var(--pink);
+    font-size: 12px;
+}
+
+
+/* BACK TO CATEGORIES */
+
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--pink);
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    transform: translateX(-5px);
+    color: white;
+}
+
+
+/* EXERCISE DETAILS PAGE */
+
+.exercise-detail {
+    background: var(--dark2);
+}
+
+.exercise-detail-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: start;
+}
+
+.exercise-detail-image {
+    position: sticky;
+    top: 115px;
+}
+
+.exercise-detail-image img {
+    width: 100%;
+    height: 470px;
+    border-radius: 14px;
+}
+
+.exercise-detail-content h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.exercise-detail-content h1 span {
+    color: var(--pink);
+}
+
+.exercise-detail-content > p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.exercise-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.exercise-meta span {
+    background: var(--dark3);
+    border: 1px solid rgba(239,98,147,0.25);
+    color: var(--pink);
+    padding: 11px 15px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.detail-block {
+    margin-top: 35px;
+}
+
+.detail-block h3 {
+    font-size: 19px;
+    margin-bottom: 17px;
+}
+
+.detail-block h3 span {
+    color: var(--pink);
+}
+
+.detail-block p,
+.detail-block li {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.detail-block ul {
+    padding-left: 20px;
+}
+
+.detail-block li {
+    margin-bottom: 10px;
+}
+
+.exercise-notice {
+    background: rgba(239,98,147,0.08);
+    border-left: 3px solid var(--pink);
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 0 10px 10px 0;
+}
+
+.exercise-notice p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* CATEGORY PAGE HERO BACKGROUNDS */
+
+.strength-hero {
+    background-image:
+        linear-gradient(90deg, rgba(16,13,16,0.95), rgba(16,13,16,0.45)),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48");
+}
+
+.yoga-hero {
+    background-image:
+        linear-gradient(90deg, rgba(16,13,16,0.95), rgba(16,13,16,0.4)),
+        url("https://images.unsplash.com/photo-1544367567-0f2fcb009e0b");
+}
+
+.walking-hero {
+    background-image:
+        linear-gradient(90deg, rgba(16,13,16,0.95), rgba(16,13,16,0.4)),
+        url("https://images.unsplash.com/photo-1476480862126-209bfaa8edc8");
+}
+
+.cardio-hero {
+    background-image:
+        linear-gradient(90deg, rgba(16,13,16,0.95), rgba(16,13,16,0.4)),
+        url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438");
+}
+
+
+/* WORKOUT PAGE RESPONSIVENESS */
+
+@media (max-width: 900px) {
+    .exercise-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .exercise-detail-layout {
+        gap: 30px;
+    }
+
+    .exercise-detail-image img {
+        height: 380px;
+    }
+}
+
+@media (max-width: 700px) {
+    .category-grid,
+    .exercise-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card {
+        min-height: 280px;
+    }
+
+    .category-card-content {
+        padding: 25px;
+    }
+
+    .exercise-card-image {
+        height: 240px;
+    }
+
+    .exercise-detail-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .exercise-detail-image {
+        position: static;
+    }
+
+    .exercise-detail-image img {
+        height: 300px;
+    }
+}
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .category-card,
+    .category-card img,
+    .exercise-card,
+    .exercise-card-image img {
+        transition: none !important;
+    }
+}
+
+
+
+/* =====================================
+   MOVE WITH US - ANIMATION OPTIMIZATION
+===================================== */
+
+/* Keep reveal animations lightweight */
+.reveal {
+    transition:
+        opacity 0.5s ease,
+        transform 0.5s ease;
+    will-change: opacity, transform;
+}
+
+/* Keep page transitions smooth */
+.page-enter,
+.page-leave {
+    transition: opacity 0.3s ease;
+}
+
+/* Reduce motion when requested by the device */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

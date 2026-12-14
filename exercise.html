@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise Details | Move With Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="page-enter">
+
+<header class="navbar">
+    <a href="index.html" class="logo">MOVE <span>WITH US</span></a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
+
+    <nav id="site-navigation">
+        <a href="index.html">Home</a>
+        <a href="workouts.html" class="active">Workouts</a>
+        <a href="wellness.html">Wellness</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<section class="page-hero workout-hero">
+    <div class="page-hero-content">
+        <p class="eyebrow">WORKOUT LIBRARY</p>
+        <h1>LEARN. MOVE. <span>GROW.</span></h1>
+        <p>Explore the exercise instructions and discover helpful tips for practicing each movement comfortably.</p>
+    </div>
+</section>
+
+<section class="section-padding exercise-detail">
+    <div class="exercise-detail-layout">
+
+        <div class="exercise-detail-image reveal">
+            <img id="exercise-image" src="" alt="Selected exercise">
+        </div>
+
+        <div class="exercise-detail-content reveal">
+
+            <a href="workouts.html" class="back-link">← BACK</a>
+
+            <p class="eyebrow" id="exercise-category">WORKOUT DETAILS</p>
+
+            <h1 id="exercise-name">Loading <span>Exercise...</span></h1>
+
+            <p id="exercise-description">
+                Select an activity from the workout library to view its details.
+            </p>
+
+            <div class="exercise-meta">
+                <span id="exercise-duration">Duration</span>
+                <span id="exercise-level">Level</span>
+                <span id="exercise-equipment">Equipment</span>
+            </div>
+
+            <div class="detail-block">
+                <h3>HOW TO <span>DO IT</span></h3>
+                <ol id="exercise-steps"></ol>
+            </div>
+
+            <div class="detail-block">
+                <h3>HELPFUL <span>TIPS</span></h3>
+                <ul id="exercise-tips"></ul>
+            </div>
+
+            <div class="exercise-notice">
+                <p><strong>SAFETY REMINDER</strong></p>
+                <p id="exercise-safety">
+                    Always choose a comfortable movement and stop if you feel pain or unwell.
+                </p>
+            </div>
+
+            <br><br>
+
+            <a href="workouts.html" class="main-button">EXPLORE MORE WORKOUTS</a>
+
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-top">
+        <div class="footer-brand">
+            <a href="index.html" class="logo">MOVE <span>WITH US</span></a>
+            <p>A space for movement, wellness, and building healthy everyday habits.</p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© <span class="current-year"></span> MOVE WITH US. ALL RIGHTS RESERVED.</p>
+        <p>MOVE WELL. LIVE WELL.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
